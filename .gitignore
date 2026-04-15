@@ -1,0 +1,4 @@
+# Ignore generated output files
+found_files.txt
+# Ignore temporary files
+_allpaths_*.txt
